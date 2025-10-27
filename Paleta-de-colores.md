@@ -1,4 +1,3 @@
-# Paleta de colores
 Tanto la página principal como la página de juego, acabar partida y el ranking comparten la misma estética y paleta de colores.
 El color #090601 se utiliza para los textos dentro del archivo, mientras que el #FFD287 se emplea para los títulos.
 El resto de los colores conforman la paleta de fondo y se aplican a los demás elementos visuales. 
