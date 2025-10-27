@@ -1,0 +1,1 @@
+La tipografía seleccionada es [EB Garamond](https://fonts.google.com/specimen/EB+Garamond?query=EB+Garamond), una fuente que destaca por su elegancia clásica y su excelente legibilidad. Hemos apostado por ella porque, dentro del catálogo de Google Fonts, es la que más se asemeja al estilo de una máquina de escribir tradicional.
