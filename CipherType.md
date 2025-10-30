@@ -1,4 +1,4 @@
-CipherType es un juego de mecanografía contrarreloj. Tu objetivo es escribir correctamente las palabras que aparecen en pantalla antes de que el tiempo se acabe. ¡Mientras más preciso seas, mayor será tu puntuación!
+CipherType es un juego de mecanografía. Tu objetivo es escribir correctamente las palabras que aparecen en pantalla. ¡Mientras más preciso seas, mayor será tu puntuación!
 
 ## ¿Cómo se juega?
 Ve al sitio web: https://ciphertype.ieti.site/
